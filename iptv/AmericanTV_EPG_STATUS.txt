@@ -1,4 +1,4 @@
-Generated: 2026-12-17T05:55:40.889259+00:00
+Generated: 2026-12-17T17:56:02.036472+00:00
 Mapped channels: 61
 Programmes: 6581
 Programmes with titles: 6581
