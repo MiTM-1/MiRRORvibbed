@@ -1,8 +1,8 @@
-Generated: 2026-12-19T17:08:20.606470+00:00
+Generated: 2026-12-20T05:05:46.186270+00:00
 Mapped channels: 61
-Programmes: 6450
-Programmes with titles: 6450
-Programmes with descriptions: 6360
+Programmes: 6480
+Programmes with titles: 6480
+Programmes with descriptions: 6396
 
 Mapped IDs:
 WNBC471.us@HD <- locals:WNBC-DT.us_locals1
